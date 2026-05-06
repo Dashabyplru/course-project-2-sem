@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эчеверия Дребберги - Flower Lover</title>
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/product.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <svg class="logo-img" width="40" height="40" viewBox="0 0 100 100" fill="none">
+                    <circle cx="50" cy="50" r="40" fill="#FFE4E9"/>
+                    <ellipse cx="50" cy="35" rx="25" ry="20" fill="#E88FA0"/>
+                    <ellipse cx="32" cy="38" rx="18" ry="14" fill="#F2A0B0"/>
+                    <ellipse cx="68" cy="38" rx="18" ry="14" fill="#F2A0B0"/>
+                    <ellipse cx="26" cy="52" rx="16" ry="12" fill="#F6B0C0"/>
+                    <ellipse cx="74" cy="52" rx="16" ry="12" fill="#F6B0C0"/>
+                    <ellipse cx="38" cy="65" rx="14" ry="10" fill="#FAC0D0"/>
+                    <ellipse cx="62" cy="65" rx="14" ry="10" fill="#FAC0D0"/>
+                    <ellipse cx="50" cy="72" rx="12" ry="8" fill="#FFD0E0"/>
+                    <ellipse cx="50" cy="50" rx="10" ry="8" fill="#FFDEE8"/>
+                </svg>
+                </svg>
+                <span>Flower Lover</span>
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">
+                <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+                    <path d="M5 10H25M5 20H25" stroke="#333" stroke-width="2"/>
+                </svg>
+            </button>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="photos.html">Фото</a></li>
+                    <li><a href="care.html">Уход</a></li>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="cart.html" class="cart-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 22C9.55228 22 10 21.5523 10 21C10 20.4477 9.55228 20 9 20C8.44772 20 8 20.4477 8 21C8 21.5523 8.44772 22 9 22Z" fill="#333"/>
+                        <path d="M20 22C20.5523 22 21 21.5523 21 21C21 20.4477 20.5523 20 20 20C19.4477 20 19 20.4477 19 21C19 21.5523 19.4477 22 20 22Z" fill="#333"/>
+                        <path d="M1 1H5L7.68 14.39C7.77144 14.8504 8.02191 15.264 8.38755 15.5583C8.75318 15.8526 9.2107 16.009 9.68 16H19.4C19.8693 16.009 20.3268 15.8526 20.6925 15.5583C21.0581 15.264 21.3086 14.8504 21.4 14.39L23 6H6" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrumb">
+        <div class="breadcrumb-inner">
+            <a href="index.html">Главная</a>
+            <span>›</span>
+            <a href="catalog.html">Каталог</a>
+            <span>›</span>
+            Эчеверия Дребберги
+        </div>
+    </div>
+
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-detail-inner">
+                <div class="product-detail-image">
+                    <img src="assets\images\echeveria-d.jpg" alt="Эчеверия Дребберги">
+                </div>
+                <div class="product-detail-info">
+                    <h1>Эчеверия Дребберги</h1>
+                    <p class="price">32.00 BYN</p>
+                    <p class="description">Эчеверия Дребберги - изящный сорт с розовыми кончиками листьев, создающий ощущение нежности и воздушности. Этот сорт особенно популярен среди коллекционеров.</p>
+                    
+                    <div class="product-features">
+                        <h3>Особенности растения</h3>
+                        <ul>
+                            <li>Нежная розовая окраска</li>
+                            <li>Компактные размеры</li>
+                            <li>Идеальна для флорариумов</li>
+                            <li>Образует множество деток</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="product-suitable">
+                        <h3>Идеально подходит для</h3>
+                        <div class="suitable-grid">
+                            <div class="suitable-item">
+                                <span class="suitable-label">Знак зодиака</span>
+                                <span class="suitable-value">Весы</span>
+                            </div>
+                            <div class="suitable-item">
+                                <span class="suitable-label">Образ жизни</span>
+                                <span class="suitable-value">Эстеты, любители нежных растений</span>
+                            </div>
+                            <div class="suitable-item">
+                                <span class="suitable-label">Сложность ухода</span>
+                                <span class="suitable-value">Простой</span>
+                            </div>
+                            <div class="suitable-item">
+                                <span class="suitable-label">Освещение</span>
+                                <span class="suitable-value">Яркий рассеянный свет</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-care">
+                        <h3>Рекомендации по уходу</h3>
+                        <p>Полив: умеренный, 1 раз в 10 дней. Освещение: яркий рассеянный свет. Температура: 18-25°C. Почва: песчаная, хорошо дренированная.</p>
+                    </div>
+                    
+                    <button class="btn" onclick="addToCart(8)">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+                <div class="form-group">
+                    <label for="review-rating">Оценка:</label>
+                    <div class="rating-stars">
+                        <span class="star" data-value="1">&#9733;</span>
+                        <span class="star" data-value="2">&#9733;</span>
+                        <span class="star" data-value="3">&#9733;</span>
+                        <span class="star" data-value="4">&#9733;</span>
+                        <span class="star" data-value="5">&#9733;</span>
+                    </div>
+                    <input type="hidden" id="review-rating" value="5">
+                </div>
+                <div class="form-group">
+                    <label for="review-text">Отзыв:</label>
+                    <textarea id="review-text" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn">Отправить отзыв</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3>Flower Lover</h3>
+                <p>Магазин красивых и неприхотливых суккулентов в Минске.</p>
+            </div>
+            <div>
+                <h3>Навигация</h3>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="care.html">Уход за растениями</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Информация</h3>
+                <ul>
+                    <li><a href="about.html">О компании</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="cart.html">Корзина</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Контакты</h3>
+                <ul>
+                    <li>Минск, ул. Одинцова 65</li>
+                    <li>+375 29 123-45-67</li>
+                    <li>info@flowerlover.by</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Flower Lover. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/product.js"></script>
+</body>
+</html>
